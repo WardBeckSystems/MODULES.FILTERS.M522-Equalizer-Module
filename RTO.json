@@ -7,89 +7,71 @@
  "verified": null,
  "derived": true,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "2",
-   "signal": "",
-   "kind": "unread",
-   "pair": null,
-   "polarity": null,
-   "confidence": "low",
-   "read_from": "schematic",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - A B - P15.jpg",
-   "page": 1
-  },
-  {
-   "pin": "12",
-   "signal": "NC",
-   "kind": "nc",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "table",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
-   "page": 22
-  },
-  {
-   "pin": "15",
-   "signal": "NC",
-   "kind": "nc",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "table",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
-   "page": 22
-  },
-  {
-   "pin": "16",
-   "signal": "NC",
-   "kind": "nc",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "table",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
-   "page": 22
-  },
-  {
-   "pin": "19",
-   "signal": "-25V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "table",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
-   "page": 22
-  },
-  {
-   "pin": "22",
-   "signal": "CHASSIS",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "table",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
-   "page": 22
-  },
-  {
-   "pin": "25",
-   "signal": "V COM",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "table",
-   "file": "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
-   "page": 22
-  }
- ],
  "straps": [],
  "power": [],
  "sources": [
   "Modules/FILTERS/M522/MANUALS/19xx - M522 - 522A - Equalizer (2).pdf",
   "Modules/FILTERS/M522/MANUALS/19xx - M522 - A B - P15.jpg"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "12",
+   "signal": "NC",
+   "kind": "nc",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "15",
+   "signal": "NC",
+   "kind": "nc",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "16",
+   "signal": "NC",
+   "kind": "nc",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "19",
+   "signal": "-25V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "22",
+   "signal": "CHASSIS",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "25",
+   "signal": "V COM",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P1",
+   "pin": "2",
+   "signal": "",
+   "kind": "unread",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M522.pins.json"
+ }
 }
