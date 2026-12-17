@@ -16,6 +16,8 @@ Ward-Beck Systems M522, 1986|19. Wiki page: [M522 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [11 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M522 - 522A - P003 - 1-1.jpg](MANUALS/19xx%20-%20M522%20-%20522A%20-%20P003%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
